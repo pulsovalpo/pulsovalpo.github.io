@@ -53,7 +53,7 @@ window.ENCUESTA = {
   /* Dirección del servicio que guarda las respuestas en tu planilla de Google.
      Mientras esté vacía (''), la encuesta funciona en MODO DE PRUEBA y no guarda nada.
      Pega aquí, entre las comillas, la dirección que termina en /exec */
-  urlEnvio: '',
+  urlEnvio: 'https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnSTBZxJ_16jEFUR8MBhmSQy6brIz-I0n6WlxdvqN1RasWKVmae9is92hXaBfBJGRQz2YlrGsNOfxWpUSR7FN-hPcDPDiNlK0tVF0BI3jYzXgLEv02Xxn2II4I2lcu963hvZwybK9qrqA5ky_SkoZ7voueed8BKnVrI-6sLHf7AYa7DmWpHR2gmAd2gR370J7B9aDnX2yjsYxnR5PQS7oaRitqWkCv732LscGE6szcbA2vK8PKYLC3dMsK2JYvR4UahdnK0nGsVKH09V73wTUsRSarF8ZQ&lib=M77RPaZy97T3ZLltvHxYVeUEQS4khLFNw',
 
   /* Respuestas terminadas en menos segundos que esto quedan marcadas como "rápidas" */
   segundosMinimos: 90
