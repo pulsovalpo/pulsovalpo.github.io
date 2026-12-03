@@ -11,6 +11,17 @@ Página del centro de estudios de opinión pública Pulso Valparaíso.
 | `css/estilos.css` | Colores, letras y diseño de todo el sitio |
 | `js/sitio.js` | Menú para celulares y comportamiento de los formularios |
 | `img/favicon.svg` | Ícono que aparece en la pestaña del navegador |
+| `encuesta-quilpue.html` | Página de la encuesta comunal de Quilpué |
+| `encuestas/quilpue.js` | Datos de Quilpué para la encuesta (autoridad, sectores, módulo local, dirección donde se guardan las respuestas) |
+| `js/encuesta.js` | Las 7 preguntas base y las reglas del cuestionario (igual para todas las comunas) |
+| `css/encuesta.css` | Diseño de las páginas de encuesta |
+
+## Cómo hacer la encuesta en otra comuna
+
+1. Copia `encuestas/quilpue.js` con el nombre de la comuna (ej. `encuestas/villa-alemana.js`) y cambia sus datos.
+2. Copia `encuesta-quilpue.html` (ej. `encuesta-villa-alemana.html`), cambia los textos que dicen Quilpué y, al final, `encuestas/quilpue.js` por el archivo nuevo.
+3. En `index.html`, cambia el enlace del botón "Responder ahora".
+4. Las respuestas llegan a la misma planilla de Google, en una pestaña nueva con el nombre de la encuesta.
 
 ## Cómo cambiar un texto
 

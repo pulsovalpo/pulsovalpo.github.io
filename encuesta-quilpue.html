@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encuesta Quilpué · Pulso Valparaíso</title>
+  <meta name="description" content="Encuesta de Pulso Valparaíso sobre la vida en Quilpué. Anónima, toma unos 5 minutos.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/encuesta.css">
+</head>
+<body class="pagina-panel">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<!-- ===================== ENCABEZADO Y MENÚ ===================== -->
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="marca" href="index.html" aria-label="Pulso Valparaíso, ir al inicio">
+      <svg width="56" height="28" viewBox="0 0 600 200" aria-hidden="true"><polyline class="pulso-linea" points="0,150 185,150 215,80 245,170 285,30 320,160 350,105 380,150 600,150" fill="none" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/><circle class="pulso-punto" cx="285" cy="30" r="30"/></svg>
+      <span class="marca-texto"><strong>PULSO</strong><span>VALPARAÍSO</span></span>
+    </a>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      Menú
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Menú principal">
+      <a href="index.html#sobre">Quiénes somos</a>
+      <a href="index.html#participa">Encuestas</a>
+      <a href="index.html#ultimo-estudio">Resultados</a>
+      <a href="index.html#como-trabajamos">Metodología</a>
+      <a href="index.html#noticias">Noticias</a>
+      <a href="index.html#contacto">Contacto</a>
+      <a class="boton boton-acento" href="index.html#participa">Responde una encuesta</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="panel">
+  <div class="contenedor">
+    <p class="migas"><a href="index.html">Inicio</a> › <a href="index.html#participa">Encuestas</a> › Quilpué</p>
+
+    <div class="encuesta-columnas">
+      <div class="encuesta-info">
+        <p class="antetitulo">Encuesta abierta</p>
+        <h1>Quilpué: la vida en tu comuna</h1>
+        <p class="bajada">Queremos conocer cómo ven las vecinas y vecinos de Quilpué su comuna y cuáles deberían ser sus prioridades.</p>
+        <div class="caja-blanca">
+          <p class="titulo-caja">Antes de empezar</p>
+          <p><b>Toma unos 5 minutos.</b> Es una pregunta por pantalla.</p>
+          <p><b>Es anónima.</b> No pedimos nombre, RUT ni datos de contacto.</p>
+          <p><b>Es para quienes viven en Quilpué</b> y tienen 18 años o más.</p>
+          <p><b>Una respuesta por persona.</b> Una vez que avanzas, no se puede volver atrás.</p>
+        </div>
+      </div>
+
+      <!-- La encuesta aparece aquí. Las preguntas están en js/encuesta.js
+           y los datos de Quilpué en encuestas/quilpue.js -->
+      <div class="encuesta-caja" id="encuesta" aria-live="polite">
+        <noscript><p style="padding-top:32px">Para responder la encuesta necesitas activar JavaScript en tu navegador.</p></noscript>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="pie pie-simple">
+  <div class="contenedor">
+    <div class="pie-final">
+      <span>© 2026 Pulso Valparaíso</span>
+      <span><a href="privacidad.html">Política de privacidad</a> · <a href="#">Términos de uso</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/sitio.js"></script>
+<script src="encuestas/quilpue.js"></script>
+<script src="js/encuesta.js"></script>
+</body>
+</html>
